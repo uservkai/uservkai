@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm uservkai</h1>
+<h1 align="center">Hi, I'm uservkai</h1>
 
 <p align="center">
   <i>Full-Stack & Backend Developer | Navigating the intersection of Technology & Finance</i>
@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I trained through the **ALX Backend Web Development** and **PLP Software Engineering (Full Stack)** programs. My journey into software engineering began with a deep curiosity for how technology powers the systems behind banking, finance, and digital economies, and my hands-on experience in **digital marketing** and **Web3-aligned product launches** gives me a cross-disciplinary view of tech.
 
@@ -14,7 +14,7 @@ I like exploring different fields, finding out how technology solves problems an
 
 ---
 
-<h2>🎯 My Vision</h2>
+<h2> My Vision</h2>
 
 <p>
 To build robust and secure systems that power digital financial tools, improve access to economic opportunity, and help bridge the gap between innovation and inclusion.
@@ -22,7 +22,7 @@ To build robust and secure systems that power digital financial tools, improve a
 
 ---
 
-## 📌 Selected Work
+##  Selected Work
 
 - **[Pesa-plan](https://github.com/uservkai/pesa-plan)** · [Live](https://pesa-plan.vercel.app/): a non-custodial financial platform for chamas, with an immutable double-entry ledger and bank/M-Pesa statement reconciliation. 149 API endpoints, 178 tests. `TypeScript` `React` `NestJS` `PostgreSQL` `Prisma`
 - **[CloudPrep AZ-900](https://github.com/uservkai/cloud-prep-az900)** · [Live](https://cloud-prep-az900.vercel.app/): an Azure Fundamentals exam-prep platform with 541 practice questions, resumable quizzes and cloud-synced progress. `React` `TanStack Start` `Supabase`
@@ -32,7 +32,7 @@ More in my [repositories](https://github.com/uservkai?tab=repositories).
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 <table>
 <tr>
@@ -63,12 +63,12 @@ More in my [repositories](https://github.com/uservkai?tab=repositories).
 
 ---
 
-## 🎓 Credentials
+##  Credentials
 
 Microsoft Azure Fundamentals (AZ-900) · PLP Software Engineering (Full Stack) · PLP AI Safari · ALX Backend Web Development
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <p align="center"><i>"Join me as I navigate the intersection of technology and finance—where code meets capital, and purpose drives innovation."</i></p>
